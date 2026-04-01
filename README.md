@@ -90,12 +90,14 @@ Validation Accuracy: 94% in 50 epoch
 Sample Output:
 Input Image → FAKE
 Confidence → 0.92
+
 🧰 Tech Stack
 Programming Language: Python
 Deep Learning: TensorFlow / Keras
 Image Processing: OpenCV, PIL
 Data Handling: NumPy, Pandas
 Visualization: Matplotlib
+
 📁 Project Structure
 Deepfake-Detection/
 │── dataset/
@@ -106,11 +108,15 @@ Deepfake-Detection/
 │── predict.py
 │── requirements.txt
 │── README.md
+
+
 🚀 Future Work
 Improve accuracy using transfer learning (ResNet, EfficientNet)
 Real-time detection using webcam
 Deploy as a web application
 Extend to video deepfake detection
+
+
 👥 Contributors
 Ishaan Verma
 Aashish Pandey
