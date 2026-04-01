@@ -105,8 +105,8 @@ Web app deployment
 Video deepfake detection
 
 👥 Contributors
+Aashish Pandey ,
 Ishaan Verma
-Aashish Pandey
 
 📌 License
 
