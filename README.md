@@ -41,8 +41,7 @@ Binary Classification (Real/Fake)
 - Dense Layers  
 - Sigmoid Output Layer  
 
-### Example:
-```python
+
 Conv2D(32, (3,3), activation='relu')
 MaxPooling2D((2,2))
 Conv2D(64, (3,3), activation='relu')
@@ -58,15 +57,19 @@ Accuracy: Metric Used
 Epochs: 50
 
 💻 Installation
+```python
 git clone https://github.com/your-username/deepfake-detection.git
 cd deepfake-detection
 pip install -r requirements.txt
+```
 
 ▶️ Usage
+```python
 Train Model
 python train.py
 Predict
 python predict.py --image path/to/image.jpg
+```
 
 📈 Results
 Training Accuracy: 95%
@@ -83,6 +86,7 @@ NumPy, Pandas
 Matplotlib
 
 📁 Project Structure
+```python
 Deepfake-Detection/
 │── dataset/
 │── models/
@@ -92,6 +96,7 @@ Deepfake-Detection/
 │── predict.py
 │── requirements.txt
 │── README.md
+```
 
 🚀 Future Work
 Use Transfer Learning (ResNet, EfficientNet)
