@@ -45,40 +45,43 @@ Binary Classification (Real/Fake)
 ```python
 Conv2D(32, (3,3), activation='relu')
 MaxPooling2D((2,2))
-
 Conv2D(64, (3,3), activation='relu')
 MaxPooling2D((2,2))
-
 Flatten()
-
 Dense(128, activation='relu')
 Dense(1, activation='sigmoid')
+
 🧪 Training Details
 Loss: Binary Crossentropy
 Optimizer: Adam
 Accuracy: Metric Used
 Epochs: 50
+
 💻 Installation
 git clone https://github.com/your-username/deepfake-detection.git
 cd deepfake-detection
 pip install -r requirements.txt
+
 ▶️ Usage
 Train Model
 python train.py
 Predict
 python predict.py --image path/to/image.jpg
+
 📈 Results
 Training Accuracy: 95%
 Validation Accuracy: 94%
 Sample Output
 Input Image → FAKE
 Confidence → 0.92
+
 🧰 Tech Stack
 Python
 TensorFlow / Keras
 OpenCV
 NumPy, Pandas
 Matplotlib
+
 📁 Project Structure
 Deepfake-Detection/
 │── dataset/
@@ -89,14 +92,17 @@ Deepfake-Detection/
 │── predict.py
 │── requirements.txt
 │── README.md
+
 🚀 Future Work
 Use Transfer Learning (ResNet, EfficientNet)
 Real-time detection (webcam)
 Web app deployment
 Video deepfake detection
+
 👥 Contributors
 Ishaan Verma
 Aashish Pandey
+
 📌 License
 
 This project is licensed under the MIT License.
